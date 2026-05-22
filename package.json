@@ -1,0 +1,13 @@
+{
+  "name": "system-design-diagram",
+  "version": "1.0.0",
+  "description": "Claude Code skill for generating organized, expressive system-design diagrams as self-contained HTML+SVG, with HTML->PNG export.",
+  "scripts": {
+    "render": "node render-png.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "jsdom": "^24.0.0",
+    "sharp": "^0.33.0"
+  }
+}
